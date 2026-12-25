@@ -2,7 +2,7 @@
  "updatedAt": "2026-12-25T12:22:03+08:00",
  "dataDate": "2026-12-25",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 100,
+ "count": 69,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -17,18 +17,6 @@
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
   },
   {
-   "title": "Google Cloud新用户$300试用金",
-   "benefit": "可领取$300 Google Cloud云额度,90天内使用",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": "$300 for 90 days",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "servernewshub.com",
-   "sourceUrl": "https://servernewshub.com/free-cloud-credits-developers-2026/",
-   "riskNote": "额度90天到期失效,超额使用可能收费"
-  },
-  {
    "title": "WinXDVD圣诞日历22款软件免费领",
    "benefit": "第二轮可免费领取WinX DVD Copy Pro及10款合作方软件，活动共22款软件免费",
    "category": "AI与软件",
@@ -39,18 +27,6 @@
    "sourceName": "clmow.github.io",
    "sourceUrl": "https://clmow.github.io/guides/winxdvd-christmas-giveaway/",
    "riskNote": "每款每天限量，部分授权仅6至12个月，大多不含免费升级且活动后不支持免费重装"
-  },
-  {
-   "title": "WinXDVD圣诞免费软件大礼包22款",
-   "benefit": "免费领取22款软件授权,第1轮含WinX MediaTrans 8.6终身版等11款Windows应用",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2026-12-28",
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "techno360.in",
-   "sourceUrl": "https://techno360.in/winxdvd-christmas-giveaway-2026/",
-   "riskNote": "分轮次发放,第1轮进行中,过期轮次可能无法补领"
   },
   {
    "title": "Gate CFD黄金空投最高3435 USDx",
@@ -125,30 +101,6 @@
    "riskNote": "需实际购买，补贴有品类封顶"
   },
   {
-   "title": "京东淘宝双12国家补贴：实付15%最高补1500元",
-   "benefit": "国家补贴按实付金额核算15%，数码单件封顶500元、家电单件封顶1500元。",
-   "category": "电商购物",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "xm.admin5.com",
-   "sourceUrl": "https://xm.admin5.com/news/16708349.shtml",
-   "riskNote": null
-  },
-  {
-   "title": "双十二国补：家电最高省1500元、数码最高500元",
-   "benefit": "双十二国家补贴按实付金额核算15%，家电单件最高省1500元、数码单件最高省500元。",
-   "category": "电商购物",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "xm.admin5.com",
-   "sourceUrl": "https://xm.admin5.com/news/16708433.shtml",
-   "riskNote": null
-  },
-  {
    "title": "哈弗猛龙新能源限时优惠高达3.5万元",
    "benefit": "哈弗猛龙新能源限时优惠高达3.5万元，含2万元置换补贴和2000元购车红包。",
    "category": "其他",
@@ -221,18 +173,6 @@
    "riskNote": "最高奖励需登上排行榜,非人人可得"
   },
   {
-   "title": "Zoomex BTC空投活动",
-   "benefit": "总奖池2 BTC，单人最高可得330美元等值BTC奖励",
-   "category": "Crypto空投",
-   "tier": "A",
-   "deadline": "2027-01-10",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "beincrypto.com",
-   "sourceUrl": "https://beincrypto.com/zoomex-launches-btc-airdrop/",
-   "riskNote": "奖励金额取决于任务完成情况，非人人可得最高额"
-  },
-  {
    "title": "Zoomex 2 BTC空投单人最高330美元",
    "benefit": "Zoomex三条交易任务赛道瓜分2 BTC奖池，单人最高可获330美元等值BTC奖励",
    "category": "Crypto空投",
@@ -243,66 +183,6 @@
    "sourceName": "bullwhisper.com",
    "sourceUrl": "https://bullwhisper.com/article/zoomex-launches-btc-airdrop-campaign-with-2-btc-in-prize-pools",
    "riskNote": "衍生品交易风险高，奖励金额取决于完成任务和奖池分配"
-  },
-  {
-   "title": "Zoomex BTC空投活动2 BTC奖池",
-   "benefit": "总奖池2 BTC，三条奖励赛道，单人最高可得价值330美元的BTC奖励",
-   "category": "Crypto空投",
-   "tier": "A",
-   "deadline": "2027-01-10",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "fintechtrader.com",
-   "sourceUrl": "https://fintechtrader.com/article/zoomex-launches-btc-airdrop-campaign-with-2-btc-in-prize-pools",
-   "riskNote": "330美元为单人上限，实际奖励视任务完成情况而定"
-  },
-  {
-   "title": "Zoomex 2 BTC空投单人最高$330",
-   "benefit": "2 BTC总奖池分三条任务线,单人最高可得330美元BTC奖励",
-   "category": "Crypto空投",
-   "tier": "A",
-   "deadline": "2027-01-10",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "app.chaingpt.org",
-   "sourceUrl": "https://app.chaingpt.org/ai-web3-news/53561/zoomex-launches-btc-airdrop-campaign-with-2-btc-in-prize-pools",
-   "riskNote": "奖励取决于任务完成情况,交易有风险"
-  },
-  {
-   "title": "Amagicsoft Magic NTFS for Mac免费终身授权",
-   "benefit": "Magic NTFS for Mac Basic版免费领取终身授权",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2027-02-28",
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "recorderonline.marketminute.com",
-   "sourceUrl": "https://recorderonline.marketminute.com/article/marketersmedia-2026-12-3-amagicsoft-releases-magic-ntfs-for-mac-with-free-lifetime-licenses-through-february-28",
-   "riskNote": "免费范围仅为Basic版，不含更高版本功能"
-  },
-  {
-   "title": "Amagicsoft Magic NTFS for Mac基础版终身免费授权",
-   "benefit": "免费领Magic NTFS for Mac基础版终身授权",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2027-02-28",
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "www.manilatimes.net",
-   "sourceUrl": "https://www.manilatimes.net/2026/12/05/tmt-newswire/plentisoft/amagicsoft-releases-magic-ntfs-for-mac-with-free-lifetime-licenses-through-february-28/2484160/amp",
-   "riskNote": null
-  },
-  {
-   "title": "Amagicsoft Magic NTFS for Mac基础版终身许可证免费领",
-   "benefit": "免费领取Magic NTFS for Mac基础版终身许可证",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2027-02-28",
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "www.manilatimes.net",
-   "sourceUrl": "https://www.manilatimes.net/2026/12/05/tmt-newswire/plentisoft/amagicsoft-releases-magic-ntfs-for-mac-with-free-lifetime-licenses-through-february-28/2484160",
-   "riskNote": null
   },
   {
    "title": "Amagicsoft Magic NTFS for Mac基础版终身许可免费领",
@@ -425,30 +305,6 @@
    "riskNote": "原文未注明领取截止时间，需尽快领取"
   },
   {
-   "title": "Epic 2026假日特卖免费领取《抓抓地牢》",
-   "benefit": "Epic 2026假日特卖连送第七款神秘游戏《抓抓地牢》，可免费领取",
-   "category": "其他",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3410799",
-   "riskNote": null
-  },
-  {
-   "title": "VideoProc圣诞活动免费领26款软件",
-   "benefit": "免费领取VideoProc Converter AI V7.8及26款合作软件，活动打包价值合计1,340美元",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.geekfan.net",
-   "sourceUrl": "https://www.geekfan.net/news/1211398119.html",
-   "riskNote": "VideoProc免费版锁定V7.8不能升级，部分软件为限时版本或额度包"
-  },
-  {
    "title": "Zooproxy 圣诞福利：纯净住宅代理免费放送",
    "benefit": "圣诞限时免费放送纯净住宅代理",
    "category": "VPS云服务",
@@ -485,18 +341,6 @@
    "riskNote": "限免窗口短，原文未给出截止日期，需尽快领取"
   },
   {
-   "title": "VideoProc圣诞送码26款正版软件0元领",
-   "benefit": "圣诞Advent Calendar活动26款软件0元领，大部分为终身授权，含VideoProc Converter AI V7.8正版授权",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "www.jikegang.com",
-   "sourceUrl": "https://www.jikegang.com/xmas-free-software-1212.html",
-   "riskNote": "注册码需及时激活保管，活动落点含VideoProc V9升级推广"
-  },
-  {
    "title": "DearMob iPhone Manager圣诞限免免费领",
    "benefit": "圣诞限免免费获得DearMob iPhone Manager，可备份清理iPhone照片视频以解决存储空间不足",
    "category": "AI与软件",
@@ -507,18 +351,6 @@
    "sourceName": "PerkRadar · 小众软件",
    "sourceUrl": "https://www.appinn.com/dearmob-iphone-manager-26",
    "riskNote": null
-  },
-  {
-   "title": "VideoProc 圣诞26款软件免费领",
-   "benefit": "VideoProc 圣诞 Advent Calendar 限时免费领取26款正版软件授权，可任选也可全领",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "fr-op.csdwl.com",
-   "sourceUrl": "https://fr-op.csdwl.com/i/?a=normal&search=date%3A%2F2026-12-13+%23Windows",
-   "riskNote": "限时圣诞活动，错过需再等一年，具体每日领取规则以活动页为准"
   },
   {
    "title": "阿里云300元学生券",
@@ -581,18 +413,6 @@
    "riskNote": "限时赠送活动可能随时结束，下载激活时注意核实来源"
   },
   {
-   "title": "VideoProc圣诞26款软件免费领",
-   "benefit": "VideoProc圣诞活动26款热门软件限时免费领取,均为正版授权而非试用版",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "fr-op.csdwl.com",
-   "sourceUrl": "https://fr-op.csdwl.com/i/?search=%23Windows",
-   "riskNote": null
-  },
-  {
    "title": "Midjourney年付8折最高年省$288",
    "benefit": "Midjourney所有计划年付享20%折扣,Basic降至$8/月,最高每年省$288",
    "category": "AI与软件",
@@ -603,18 +423,6 @@
    "sourceName": "aicredits.tech",
    "sourceUrl": "https://aicredits.tech/deals/midjourney-annual-discount-20-off",
    "riskNote": "需按年付费,Basic年付$96"
-  },
-  {
-   "title": "VideoProc圣诞活动26款软件免费送",
-   "benefit": "VideoProc圣诞Advent Calendar活动免费送26款软件,含AI视频图像增强终身版等圣诞限免",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "bsky.app",
-   "sourceUrl": "https://bsky.app/profile/appinn.bsky.social/post/3n4ezr7l5dl23",
-   "riskNote": "圣诞限时活动,各软件领取窗口与许可证类型以活动页为准,谨防仿冒下载站"
   },
   {
    "title": "Bitget Winter Bonanza VIP最高2,000 USDT",
@@ -821,18 +629,6 @@
    "riskNote": null
   },
   {
-   "title": "ASCOMP Screencapt Professional终身授权限免",
-   "benefit": "免费领ASCOMP Screencapt Professional录屏工具Windows终身授权，原价24.9美元",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "taiyangsol.com",
-   "sourceUrl": "https://taiyangsol.com/items/ahwzejokq8zgi9x695wqw0gyz",
-   "riskNote": "限免有效截止时间未注明"
-  },
-  {
    "title": "华为鸿蒙一亿感恩有礼：参与活动最高获价值883元积分",
    "benefit": "参与鸿蒙一亿感恩有礼积分活动，最高可获得价值883元的积分",
    "category": "其他",
@@ -869,16 +665,16 @@
    "riskNote": "标题标注【存疑】，领取前需核实真实性及额度可用范围"
   },
   {
-   "title": "Oracle免费云服务器",
-   "benefit": "可免费使用Oracle云服务器",
+   "title": "Oracle Cloud Always Free Ampere免费额度",
+   "benefit": "Oracle Always Free Ampere免费额度包含2 OCPU和12GB内存。",
    "category": "VPS云服务",
    "tier": "S",
    "deadline": null,
    "permanent": false,
    "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3403475",
-   "riskNote": null
+   "sourceName": "vuncloud.com",
+   "sourceUrl": "https://vuncloud.com/blog/articles/2026-12-11-global-free-cloud-resources-servers-credits-always-free/2026-12-11-global-free-cloud-resources-servers-credits-always-free.html",
+   "riskNote": "超出免费额度的资源可能产生费用，创建实例时需核对规格和区域可用性。"
   },
   {
    "title": "GPT开源项目免费送6个月200美元Pro",
@@ -905,18 +701,6 @@
    "riskNote": "需审核通过，未通过不能领取"
   },
   {
-   "title": "Qoder开源贡献者免费1个月Ultra",
-   "benefit": "非付费的开源维护者或活跃贡献者申请通过后可免费使用1个月价值$200的Ultra订阅",
-   "category": "AI与软件",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.python4office.cn",
-   "sourceUrl": "https://www.python4office.cn/qoder-open-source-ultra-20261218/",
-   "riskNote": "需审核通过，并非注册即得"
-  },
-  {
    "title": "HSBC美国开户奖励最高留存3,000美元",
    "benefit": "开立HSBC账户完成要求后扣除费用实际可留存最高3,000美元奖励",
    "category": "海外银行",
@@ -929,66 +713,6 @@
    "riskNote": "原文未列具体门槛和费用，申请前须在银行官方页核对全部条件"
   },
   {
-   "title": "Oracle Cloud Always Free免费云服务器",
-   "benefit": "2台AMD micro VM加Ampere ARM共最高2 OCPU/12GB内存、200GB块存储及10TB/月流量，永久免费",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "free.toppn.com",
-   "sourceUrl": "https://free.toppn.com/categories/vps",
-   "riskNote": null
-  },
-  {
-   "title": "Google Cloud新用户300美元赠金试用",
-   "benefit": "新用户可得300美元Google Cloud赠金用于短期试用云服务",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.vpscompass.com",
-   "sourceUrl": "https://www.vpscompass.com/free-vps-guide/",
-   "riskNote": "需绑卡，有回收、到期暂停及超额扣费等限制"
-  },
-  {
-   "title": "Oracle Cloud Always Free永久免费虚拟机",
-   "benefit": "Oracle Cloud Always Free提供无结束日期的永久免费虚拟机",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "0x.cloud",
-   "sourceUrl": "https://0x.cloud/blog/free-vps",
-   "riskNote": "绑卡验证可能失败;长期闲置实例可能被回收,超额资源收费"
-  },
-  {
-   "title": "Oracle Always Free永久免费云服务器",
-   "benefit": "Oracle Always Free提供合计12GB内存的Arm虚拟机及两台1GB AMD虚拟机，无结束日期",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "fastero.com",
-   "sourceUrl": "https://fastero.com/blog/free-vps",
-   "riskNote": "超出免费额度部分会产生费用"
-  },
-  {
-   "title": "Oracle Cloud Always Free Ampere免费额度",
-   "benefit": "Oracle Always Free Ampere免费额度包含2 OCPU和12GB内存。",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "vuncloud.com",
-   "sourceUrl": "https://vuncloud.com/blog/articles/2026-12-11-global-free-cloud-resources-servers-credits-always-free/2026-12-11-global-free-cloud-resources-servers-credits-always-free.html",
-   "riskNote": "超出免费额度的资源可能产生费用，创建实例时需核对规格和区域可用性。"
-  },
-  {
    "title": "Oracle与Google Cloud长期免费云实例",
    "benefit": "Oracle Always Free Ampere提供2 OCPU和12GB内存，Google Cloud e2-micro在三个美国地区可按每月小时数免费使用。",
    "category": "VPS云服务",
@@ -999,18 +723,6 @@
    "sourceName": "vuncloud.com",
    "sourceUrl": "https://vuncloud.com/en/blog/articles/2026-12-11-global-free-cloud-resources-servers-credits-always-free/2026-12-11-global-free-cloud-resources-servers-credits-always-free.html",
    "riskNote": "超出免费额度可能产生费用，应设置用量和账单提醒。"
-  },
-  {
-   "title": "SoFi Checking and Savings开户奖励：最高400美元",
-   "benefit": "开设SoFi Checking and Savings最高可获400美元奖励，储蓄还可享+1.10%年利率提升。",
-   "category": "海外银行",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.fool.com",
-   "sourceUrl": "https://www.fool.com/money/banks/articles/best-bank-account-bonuses-this-week-dec-6-2026/",
-   "riskNote": null
   },
   {
    "title": "SoFi支票储蓄开户奖励：最高400美元",
@@ -1037,18 +749,6 @@
    "riskNote": "该汇总未逐项核实开通，以AWS官方页面为准，需注意绑卡与收费规则"
   },
   {
-   "title": "Oracle Cloud Always Free永久免费VPS",
-   "benefit": "永久免费使用2核12GB Arm实例及2台AMD微型实例，含200GB存储和每月10TB出站流量。",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "free-vps-guide.netlify.app",
-   "sourceUrl": "https://free-vps-guide.netlify.app/",
-   "riskNote": "需绑卡验证，超出免费额度会收费"
-  },
-  {
    "title": "BMO银行开户奖励600美元",
    "benefit": "BMO银行开户奖励600美元。",
    "category": "海外银行",
@@ -1071,54 +771,6 @@
    "sourceName": "tokens.yangtokent.com",
    "sourceUrl": "https://tokens.yangtokent.com/en/vps/",
    "riskNote": "需绑卡"
-  },
-  {
-   "title": "甲骨文云Oracle Always Free永久免费虚拟机",
-   "benefit": "可永久免费使用甲骨文云Always Free虚拟机,含2台AMD虚拟机。",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "tokens.yangtokent.com",
-   "sourceUrl": "https://tokens.yangtokent.com/vps/",
-   "riskNote": "需绑卡,免费额度有区域与容量限制。"
-  },
-  {
-   "title": "Oracle Cloud与Google Cloud：永久免费计算额度",
-   "benefit": "Oracle Cloud和Google Cloud提供长期免费计算额度，可免费试用云服务器。",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "onedollarvps.com",
-   "sourceUrl": "https://onedollarvps.com/blogs/6-best-free-vps-hosting-providers",
-   "riskNote": "免费额度有限，超额可能产生费用。"
-  },
-  {
-   "title": "SoFi支票储蓄开户奖励最高400美元",
-   "benefit": "开立SoFi Checking and Savings账户，最高可领400美元奖励，储蓄年化最高4.40%。",
-   "category": "海外银行",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.fool.com",
-   "sourceUrl": "https://www.fool.com/money/banks/articles/best-bank-account-bonuses-this-week-nov-22-2026/",
-   "riskNote": null
-  },
-  {
-   "title": "Google Cloud免费试用300美元额度",
-   "benefit": "新用户可领300美元云额度试用Google Cloud",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "serverbudget.com",
-   "sourceUrl": "https://serverbudget.com/free-trial-vps",
-   "riskNote": null
   },
   {
    "title": "VideoProc圣诞日历多款软件免费终身授权",
@@ -1169,18 +821,6 @@
    "riskNote": "每日游戏只送24小时，需在更换前领取"
   },
   {
-   "title": "VideoProc圣诞26款软件免费领",
-   "benefit": "VideoProc圣诞Advent Calendar活动26款软件限时免费领取,均为正版授权可全领",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "圣诞期间限时免费领取",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "fr-op.csdwl.com",
-   "sourceUrl": "https://fr-op.csdwl.com/i/?a=normal&search=date%3A%2F2026-12-12+%23macOS",
-   "riskNote": "圣诞限时活动,各软件授权范围以活动页说明为准"
-  },
-  {
    "title": "Chase Total Checking开户奖励400美元",
    "benefit": "开户并在90天内直接存款1,000美元以上，可得400美元开户奖励。",
    "category": "海外银行",
@@ -1191,18 +831,6 @@
    "sourceName": "getbonusboard.com",
    "sourceUrl": "https://getbonusboard.com/bank-bonus-requirements/",
    "riskNote": "需满足直接存款要求，奖金到账条件以银行条款为准"
-  },
-  {
-   "title": "Devin AI 绑定 ChatGPT 付费计划领 $200 Cloud Credit",
-   "benefit": "绑定 ChatGPT 付费计划可领取价值 $200 的 Devin Cloud Credit，有效期30天，约相当于体验一个月 Devin Max",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "有效期30天",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "yangmao.xxk.cc.cd",
-   "sourceUrl": "https://yangmao.xxk.cc.cd/",
-   "riskNote": "需已有或开通 ChatGPT 付费计划，额度有效期仅30天"
   }
  ]
 }
