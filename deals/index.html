@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>薅羊毛情报 · WGfy Studio</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js"></script></head><body>
+<p class="nav"><a href="/">← WGfy Studio</a></p><h1>薅羊毛情报</h1><p class="meta" id="meta">加载中…</p><div id="list"></div>
+<script>load(isCN()?"/data/deals-cn.json":"/data/deals.json").then(d=>{
+ document.getElementById("meta").textContent=`数据日期 ${d.dataDate} · 共 ${d.count} 条 S/A 情报 · ${d.source}`;
+ document.getElementById("list").innerHTML=d.items.map(i=>`<div class="card"><span class="tier ${esc(i.tier)}">${esc(i.tier)}</span>
+ <b> ${esc(i.title)}</b><p class="small">${esc(i.benefit||"")}</p>
+ <p class="small">${esc(i.category||"")} · 截止 ${esc(i.deadline||"未注明")}${i.permanent?" · 长期":""} · ${i.verified==="source"?"官方来源":"待核实"}${i.riskNote?" · ⚠ "+esc(i.riskNote):""}</p>
+ ${i.sourceUrl?`<p class="small"><a href="${esc(i.sourceUrl)}" rel="noopener noreferrer">来源：${esc(i.sourceName||i.sourceUrl)}</a></p>`:""}</div>`).join("");
+}).catch(e=>document.getElementById("meta").textContent="数据加载失败 "+e)</script></body></html>

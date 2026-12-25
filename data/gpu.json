@@ -1,0 +1,60 @@
+{
+ "updatedAt": "2026-12-25T12:22:03+08:00",
+ "dataDate": "2026-12-25",
+ "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
+ "platforms": [
+  {
+   "name": "Kaggle",
+   "gpu": "T4 x2",
+   "freeQuota": "30 小时/周 GPU",
+   "ram": "29 GB",
+   "fit": "批量生图、长任务；单会话上限 12 小时",
+   "note": "周配额按自然周刷新，超限后排队到下周"
+  },
+  {
+   "name": "Google Colab",
+   "gpu": "T4（免费档）",
+   "freeQuota": "动态分配，无固定时长",
+   "ram": "约 12 GB",
+   "fit": "交互式实验、短任务",
+   "note": "免费档同时只允许一个会话，繁忙时可能分配不到 GPU"
+  },
+  {
+   "name": "ModelScope 魔搭",
+   "gpu": "A10 24GB 等",
+   "freeQuota": "魔粒体系 + 实例时长",
+   "ram": "—",
+   "fit": "国内直连、模型生态",
+   "note": "额度规则以平台公告为准"
+  },
+  {
+   "name": "百度 AI Studio",
+   "gpu": "V100 等",
+   "freeQuota": "每日算力点",
+   "ram": "—",
+   "fit": "国内直连、Paddle 生态",
+   "note": "算力点每日重置"
+  },
+  {
+   "name": "AMD Radeon Cloud",
+   "gpu": "W7900D 48GB",
+   "freeQuota": "积分制（1 积分/小时）",
+   "ram": "—",
+   "fit": "大显存推理/微调",
+   "note": "Token Factory 模型 API 另有每日上限"
+  },
+  {
+   "name": "Lightning AI Studio",
+   "gpu": "免费档以 CPU 为主",
+   "freeQuota": "Studio 免费档",
+   "ram": "15 GiB",
+   "fit": "临时脚本与环境",
+   "note": "空闲睡眠，适合短时计算"
+  }
+ ],
+ "principles": [
+  "跨平台调度，不在单平台多账号轮换",
+  "配额按实际消耗记账",
+  "查不到的余额标未核实，不拿旧数冒充"
+ ]
+}

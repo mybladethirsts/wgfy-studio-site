@@ -1,0 +1,10 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>免费 GPU 指南 · WGfy Studio</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js"></script></head><body>
+<p class="nav"><a href="/">← WGfy Studio</a></p><h1>免费 GPU 指南</h1><p class="meta" id="meta">加载中…</p><div id="list"></div>
+<script>load("/data/gpu.json").then(d=>{
+ document.getElementById("meta").textContent=`数据日期 ${d.dataDate} · 平台公开规格与免费额度，个人配额不在公开版`;
+ document.getElementById("list").innerHTML=d.platforms.map(p=>`<div class="card"><b>${esc(p.name)}</b>
+ <p class="small">GPU：${esc(p.gpu)} · 免费额度：${esc(p.freeQuota)} · 内存：${esc(p.ram)}</p>
+ <p class="small">适用：${esc(p.fit)}</p><p class="small">${esc(p.note)}</p></div>`).join("")
+ +`<div class="card"><b>调度原则</b>${d.principles.map(x=>`<p class="small">· ${esc(x)}</p>`).join("")}</div>`;
+}).catch(e=>document.getElementById("meta").textContent="数据加载失败 "+e)</script></body></html>

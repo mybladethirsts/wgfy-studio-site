@@ -1,0 +1,19 @@
+{
+ "updatedAt": "2026-12-25T12:22:03+08:00",
+ "dataDate": "2026-12-25",
+ "source": "FxTwitter 只读核验",
+ "account": "@firethewalla",
+ "followers": 643,
+ "following": 1120,
+ "posts": 658,
+ "followersAsOf": "2026-12-25",
+ "focus": "每天实测 AI 新东西：前沿模型、生图玩法，顺带看加密市场",
+ "recent": [
+  {
+   "date": "2026-12-24",
+   "title": "Altman 提议美国新设联邦机构监管最前沿实验室",
+   "url": "https://x.com/firethewalla/status/2135999480193589279"
+  }
+ ],
+ "cadence": "每天 1 条中文长帖 + 英文短帖，重要信息一手核实后发布"
+}

@@ -1,0 +1,7 @@
+*{margin:0;padding:0;box-sizing:border-box}body{background:#0e1116;color:#e6e9ee;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:24px;max-width:880px;margin:0 auto}
+a{color:#5b9dff;text-decoration:none}h1{font-size:1.9rem;margin:12px 0}.accent{color:#5b9dff}
+.meta{color:#8b95a5;font-size:.85rem;margin-bottom:20px}.card{background:#161c26;border:1px solid #232c3d;border-radius:12px;padding:16px;margin:12px 0}
+.tier{display:inline-block;padding:1px 8px;border-radius:99px;font-size:.75rem;font-weight:700}.S{background:#7a2d12;color:#ffb59d}.A{background:#274b73;color:#a9ccff}
+.small{color:#8b95a5;font-size:.82rem;margin-top:6px;line-height:1.6}.nav a{margin-right:16px}
+.entry{display:block;background:#161c26;border:1px solid #232c3d;border-radius:14px;padding:22px;margin:14px 0;color:#e6e9ee}
+.entry b{font-size:1.15rem}.entry p{color:#9aa4b0;margin-top:6px;line-height:1.6}
