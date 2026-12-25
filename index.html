@@ -1,8 +1,63 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>WGfy Studio</title><link rel="stylesheet" href="/assets/style.css"></head><body>
-<h1><span class="accent">WGfy</span> Studio</h1>
-<p class="meta">公开看板镜像 · 每日更新 · 内部看板不公开</p>
-<a class="entry" href="/deals/"><b>薅羊毛情报</b><p>S/A 分级公开福利情报，带截止时间与来源链接。</p></a>
-<a class="entry" href="/gpu/"><b>免费 GPU 指南</b><p>Kaggle / Colab / 魔搭 / AI Studio 等免费算力平台规格与适用场景。</p></a>
-<a class="entry" href="/x/"><b>X 数据 · @firethewalla</b><p>公开账号数据与近期帖子。</p></a>
-</body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>羊毛聚合 · WGfy Studio — 全球免费福利与优惠情报 Deals Hub</title>
+<meta name="description" content="WGfy Studio 羊毛聚合：每日更新的 S/A 分级免费福利情报，覆盖 AI 与软件、VPS 云服务、海外银行、Crypto 空投、电商购物等，带截止时间、核实状态、风险提示与来源链接，面向海内外浏览者。">
+<meta property="og:title" content="羊毛聚合 · WGfy Studio — Deals Hub">
+<meta property="og:description" content="每日更新的免费福利与优惠情报：分级、分类、截止时间、风险提示、来源链接一目了然。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wgfystudio.loc.cc/">
+<meta name="theme-color" content="#0e1116">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%235b9dff'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3EW%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="/assets/style.css">
+<script src="/assets/app.js"></script>
+<script src="/assets/deals.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><span class="accent">WGfy</span> Studio</a>
+  <nav class="topnav">
+    <a href="/" class="on">羊毛聚合 <span class="en">Deals</span></a>
+    <a href="/gpu/">免费 GPU <span class="en">Free GPU</span></a>
+    <a href="/x/">X 数据 <span class="en">X Stats</span></a>
+  </nav>
+</header>
+<section class="hero">
+  <h1>🧧 羊毛聚合 <span class="en-h">Deals Hub</span></h1>
+  <p class="tagline">全球免费福利与优惠情报，每日更新、分级筛选、风险先行——面向海内外浏览者，先核实再参与。</p>
+  <p class="tagline en-line">Freebies, credits &amp; deals worldwide, graded S/A and refreshed daily. Always verify at the source before you join.</p>
+  <p class="meta" id="meta">加载中… Loading…</p>
+  <div class="stats">
+    <div class="stat"><b id="statTotal">–</b><span>在架情报 Deals</span></div>
+    <div class="stat"><b id="statS">–</b><span>S 级精选 Top picks</span></div>
+    <div class="stat"><b id="statVerified">–</b><span>官方来源 Verified</span></div>
+    <div class="stat"><b id="statCats">–</b><span>覆盖分类 Categories</span></div>
+  </div>
+</section>
+<section id="sSection" hidden>
+  <h2>⭐ S 级精选 <span class="en-h">Top Picks</span></h2>
+  <div class="grid" id="sList"></div>
+</section>
+<section class="filters" aria-label="筛选">
+  <h2>🔎 全部情报 <span class="en-h">All Deals</span></h2>
+  <input id="search" type="search" placeholder="搜索关键词，如 云服务器 / AI / 酒店… Search…" aria-label="搜索">
+  <div class="fbar" id="catBar" aria-label="分类筛选"></div>
+  <div class="fbar" id="tierBar" aria-label="等级筛选">
+    <button class="fchip on" data-tier="全部">全部等级 All tiers</button>
+    <button class="fchip" data-tier="S">S 级</button>
+    <button class="fchip" data-tier="A">A 级</button>
+    <label class="toggle"><input type="checkbox" id="verifiedOnly"> 只看官方来源 Verified only</label>
+  </div>
+  <p class="meta" id="resultCount"></p>
+</section>
+<main class="grid" id="list"></main>
+<footer>
+  <p><b>数据来源与更新</b>：情报聚合自公开渠道，每日更新并按价值分 S/A 两级；标注「官方来源」为已对照官方页面核实，「待核实」为尚未逐项核对，参与前请务必到来源页确认资格、地区限制与截止时间。</p>
+  <p><b>风险声明</b>：本站仅做信息聚合，不构成任何投资、金融或消费建议；免费额度、空投与开户奖励均可能变更或取消，涉及绑卡、充值、KYC 的活动请自行评估风险，谨防钓鱼与冒充官方的链接。</p>
+  <p class="en-line">Disclaimer: aggregated public information only, not financial advice. Offers may change or expire; verify eligibility and deadlines at the source.</p>
+  <p class="meta">WGfy Studio · 羊毛聚合 Deals Hub · 内部看板不公开</p>
+</footer>
+</body>
+</html>

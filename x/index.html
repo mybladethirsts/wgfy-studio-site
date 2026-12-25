@@ -1,6 +1,6 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="WGfy Studio X 账号 @firethewalla 公开数据与近期帖子。"><meta name="theme-color" content="#0e1116">
 <title>X 数据 · WGfy Studio</title><link rel="stylesheet" href="/assets/style.css"><script src="/assets/app.js"></script></head><body>
-<p class="nav"><a href="/">← WGfy Studio</a></p><h1>X 数据</h1><p class="meta" id="meta">加载中…</p><div id="list"></div>
+<header class="topbar"><a class="brand" href="/"><span class="accent">WGfy</span> Studio</a><nav class="topnav"><a href="/">羊毛聚合 <span class="en">Deals</span></a><a href="/gpu/">免费 GPU <span class="en">Free GPU</span></a><a href="/x/" class="on">X 数据 <span class="en">X Stats</span></a></nav></header><h1>X 数据</h1><p class="meta" id="meta">加载中…</p><div id="list"></div>
 <script>load("/data/x.json").then(d=>{
  document.getElementById("meta").textContent=`${d.account} · 数据日期 ${d.dataDate} · ${d.source}`;
  document.getElementById("list").innerHTML=`<div class="card"><b>粉丝 ${d.followers}</b> · 关注 ${d.following} · 帖数 ${d.posts}
