@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-25T12:22:03+08:00",
- "dataDate": "2026-12-25",
+ "updatedAt": "2026-12-26T10:21:30+08:00",
+ "dataDate": "2026-12-26",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 69,
+ "count": 72,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -15,6 +15,18 @@
    "sourceName": "teczpert.com",
    "sourceUrl": "https://teczpert.com/best-cloud-free-tiers-for-developers/",
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
+  },
+  {
+   "title": "Epic限免《DEATHLOOP》",
+   "benefit": "Epic平台限时免费领取《DEATHLOOP》",
+   "category": "其他",
+   "tier": "A",
+   "deadline": "2026-12-27",
+   "permanent": false,
+   "verified": "source",
+   "sourceName": "PerkRadar · Epic",
+   "sourceUrl": "https://store.epicgames.com/zh-CN/p/deathloop",
+   "riskNote": null
   },
   {
    "title": "WinXDVD圣诞日历22款软件免费领",
@@ -39,6 +51,18 @@
    "sourceName": "www.gate.com",
    "sourceUrl": "https://www.gate.com/announcements/article/103433",
    "riskNote": "CFD交易有亏损风险，最高奖励需达到相应档位"
+  },
+  {
+   "title": "Gemini 台湾大专生免费领 Google AI Plus 一年",
+   "benefit": "台湾大专生可免费使用 Google AI Plus 一年，需在12月31日前兑换",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": "2026-12-31",
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "ai-tool-notes-ruy.pages.dev",
+   "sourceUrl": "https://ai-tool-notes-ruy.pages.dev/promos",
+   "riskNote": "仅限台湾大专生资格，逾期无法兑换；原文未说明绑卡及到期续费规则"
   },
   {
    "title": "滴滴河源冬日出行150元券包",
@@ -209,6 +233,18 @@
    "riskNote": null
   },
   {
+   "title": "PopVPN 圣诞免费领180天高级会员",
+   "benefit": "免费领取180天PopVPN高级会员。",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "linux.do",
+   "sourceUrl": "https://linux.do/t/topic/3429471",
+   "riskNote": "原文未说明该项是否需要绑卡及到期是否自动续费，领取时需核对。"
+  },
+  {
    "title": "Mux Video免费套餐：每月10万播放分钟",
    "benefit": "注册可获每月100,000分钟视频分发额度，并含100,000 Mux Robots（AI工作流）",
    "category": "VPS云服务",
@@ -339,18 +375,6 @@
    "sourceName": "yoabocc.pages.dev",
    "sourceUrl": "https://yoabocc.pages.dev/_print/blog/tools/deals/",
    "riskNote": "限免窗口短，原文未给出截止日期，需尽快领取"
-  },
-  {
-   "title": "DearMob iPhone Manager圣诞限免免费领",
-   "benefit": "圣诞限免免费获得DearMob iPhone Manager，可备份清理iPhone照片视频以解决存储空间不足",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · 小众软件",
-   "sourceUrl": "https://www.appinn.com/dearmob-iphone-manager-26",
-   "riskNote": null
   },
   {
    "title": "阿里云300元学生券",
@@ -639,6 +663,18 @@
    "sourceName": "linux.do",
    "sourceUrl": "https://linux.do/t/topic/3234406",
    "riskNote": null
+  },
+  {
+   "title": "awesome-free-cloud已验证免费VPS与云服务器汇总",
+   "benefit": "汇总已验证的免费VPS、云服务器和开发环境，并标注绑卡要求、额度限制及核查日期",
+   "category": "VPS云服务",
+   "tier": "S",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "github.com",
+   "sourceUrl": "https://github.com/hanaseami/awesome-free-cloud",
+   "riskNote": "不同服务商的绑卡要求、额度和有效期不同，申请前需核对最新核查日期"
   },
   {
    "title": "Replit圣诞活动免费送2个月Pro",
