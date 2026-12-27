@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-26T10:21:30+08:00",
- "dataDate": "2026-12-26",
+ "updatedAt": "2026-12-27T10:19:43+08:00",
+ "dataDate": "2026-12-27",
  "source": "FxTwitter 只读核验",
  "account": "@firethewalla",
  "followers": 644,
  "following": 1120,
- "posts": 665,
- "followersAsOf": "2026-12-26",
+ "posts": 670,
+ "followersAsOf": "2026-12-27",
  "focus": "每天实测 AI 新东西：前沿模型、生图玩法，顺带看加密市场",
  "recent": [
   {
-   "date": "2026-12-25",
-   "title": "Musk Cybercab 200 MPGe 英文短帖",
-   "url": "https://x.com/firethewalla/status/2136395276403331457"
+   "date": "2026-12-26",
+   "title": "黄仁勋五条模型线英文短帖",
+   "url": "https://x.com/firethewalla/status/2136756642255655159"
   }
  ],
  "cadence": "每天 1 条中文长帖 + 英文短帖，重要信息一手核实后发布"

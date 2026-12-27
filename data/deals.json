@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T10:21:30+08:00",
- "dataDate": "2026-12-26",
+ "updatedAt": "2026-12-27T10:19:43+08:00",
+ "dataDate": "2026-12-27",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 72,
+ "count": 74,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -15,18 +15,6 @@
    "sourceName": "teczpert.com",
    "sourceUrl": "https://teczpert.com/best-cloud-free-tiers-for-developers/",
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
-  },
-  {
-   "title": "Epic限免《DEATHLOOP》",
-   "benefit": "Epic平台限时免费领取《DEATHLOOP》",
-   "category": "其他",
-   "tier": "A",
-   "deadline": "2026-12-27",
-   "permanent": false,
-   "verified": "source",
-   "sourceName": "PerkRadar · Epic",
-   "sourceUrl": "https://store.epicgames.com/zh-CN/p/deathloop",
-   "riskNote": null
   },
   {
    "title": "WinXDVD圣诞日历22款软件免费领",
@@ -231,6 +219,30 @@
    "sourceName": "finance.sina.cn",
    "sourceUrl": "https://finance.sina.cn/2026-12-19/detail-inkerrww2136321.d.html",
    "riskNote": null
+  },
+  {
+   "title": "dl.new 免费每周 10M DeepSeek V4.1 Flash 额度",
+   "benefit": "免费档每周10M tokens，模型为DeepSeek V4.1 Flash，用完不扣费，周一重置",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1159520-1",
+   "riskNote": "新GitHub账号可能受限"
+  },
+  {
+   "title": "ZCode圣诞1亿GLM-5.4 Token第二轮开抢",
+   "benefit": "圣诞活动第二轮可抢1亿GLM-5.4 Token，先到先得",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "loria.are.ink",
+   "sourceUrl": "https://loria.are.ink/post/deals-09/",
+   "riskNote": "限量先到先得，需准时抢领"
   },
   {
    "title": "PopVPN 圣诞免费领180天高级会员",
@@ -663,6 +675,18 @@
    "sourceName": "linux.do",
    "sourceUrl": "https://linux.do/t/topic/3234406",
    "riskNote": null
+  },
+  {
+   "title": "三款免费机可任选（免费VPS）",
+   "benefit": "免费领取三款配置任选的KVM虚拟机，基于Debian，支持IPv4+IPv6双栈网络",
+   "category": "VPS云服务",
+   "tier": "S",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1159725-1",
+   "riskNote": "需本人实名认证；免费机禁止转售、网络代理、挖矿、PCDN、BT/PT等高占用用途"
   },
   {
    "title": "awesome-free-cloud已验证免费VPS与云服务器汇总",
