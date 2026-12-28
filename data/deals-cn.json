@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27T10:19:43+08:00",
- "dataDate": "2026-12-27",
+ "updatedAt": "2026-12-28T10:21:14+08:00",
+ "dataDate": "2026-12-28",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 53,
+ "count": 54,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -135,6 +135,18 @@
    "sourceName": "shop.coolhs.com",
    "sourceUrl": "https://shop.coolhs.com/blog/software-lifetime-freebie-roundup-three-routes",
    "riskNote": null
+  },
+  {
+   "title": "Claude Duet 付费计划免费促销额度",
+   "benefit": "付费计划用户可获每周500美元免费促销额度,至1月8日",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": "2027-01-08",
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "dimeradar.com",
+   "sourceUrl": "https://dimeradar.com/ai/changes",
+   "riskNote": "仅限付费计划,属于促销额度;原文未说明绑卡及续费细节"
   },
   {
    "title": "Amagicsoft Magic NTFS for Mac基础版终身许可免费领",
