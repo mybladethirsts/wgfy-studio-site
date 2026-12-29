@@ -1,18 +1,23 @@
 {
- "updatedAt": "2026-12-28T10:21:14+08:00",
- "dataDate": "2026-12-28",
+ "updatedAt": "2026-12-29T10:19:28+08:00",
+ "dataDate": "2026-12-29",
  "source": "FxTwitter 只读核验",
  "account": "@firethewalla",
- "followers": 647,
- "following": 1119,
- "posts": 680,
- "followersAsOf": "2026-12-28",
+ "followers": 646,
+ "following": 1120,
+ "posts": 687,
+ "followersAsOf": "2026-12-29",
  "focus": "每天实测 AI 新东西：前沿模型、生图玩法，顺带看加密市场",
  "recent": [
   {
-   "date": "2026-12-27",
-   "title": "Coinbase 被盗：官方「一小笔」与链上估算",
-   "url": "https://x.com/firethewalla/status/2137172885022396575"
+   "date": "2026-12-28",
+   "title": "SpaceX 与 Trump Accounts",
+   "url": "https://x.com/firethewalla/status/2137369172321669495"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Trump 芯片法案",
+   "url": "https://x.com/firethewalla/status/2137391938349461835"
   }
  ],
  "cadence": "每天 1 条中文长帖 + 英文短帖，重要信息一手核实后发布"

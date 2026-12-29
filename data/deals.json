@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28T10:21:14+08:00",
- "dataDate": "2026-12-28",
+ "updatedAt": "2026-12-29T10:19:28+08:00",
+ "dataDate": "2026-12-29",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
  "count": 75,
  "items": [
@@ -17,18 +17,6 @@
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
   },
   {
-   "title": "WinXDVD圣诞日历22款软件免费领",
-   "benefit": "第二轮可免费领取WinX DVD Copy Pro及10款合作方软件，活动共22款软件免费",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2026-12-28",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "clmow.github.io",
-   "sourceUrl": "https://clmow.github.io/guides/winxdvd-christmas-giveaway/",
-   "riskNote": "每款每天限量，部分授权仅6至12个月，大多不含免费升级且活动后不支持免费重装"
-  },
-  {
    "title": "Gate CFD黄金空投最高3435 USDx",
    "benefit": "报名并交易CFD可按档位获得最高0.121 XAUT，签到等奖励合计最高3435 USDx",
    "category": "Crypto空投",
@@ -39,6 +27,18 @@
    "sourceName": "www.gate.com",
    "sourceUrl": "https://www.gate.com/announcements/article/103433",
    "riskNote": "CFD交易有亏损风险，最高奖励需达到相应档位"
+  },
+  {
+   "title": "Epic免费领取《Alien: Isolation》",
+   "benefit": "Epic限时免费领取游戏《Alien: Isolation》",
+   "category": "其他",
+   "tier": "A",
+   "deadline": "2026-12-30",
+   "permanent": false,
+   "verified": "source",
+   "sourceName": "PerkRadar · Epic",
+   "sourceUrl": "https://store.epicgames.com/zh-CN/p/alien-isolation",
+   "riskNote": null
   },
   {
    "title": "Gemini 台湾大专生免费领 Google AI Plus 一年",
@@ -230,6 +230,18 @@
    "verified": "unverified",
    "sourceName": "finance.sina.cn",
    "sourceUrl": "https://finance.sina.cn/2026-12-19/detail-inkerrww2136321.d.html",
+   "riskNote": null
+  },
+  {
+   "title": "QOwnNotes 开源 Markdown 笔记本 v26.12.11 绿色版",
+   "benefit": "免费使用开源 Markdown 笔记本 QOwnNotes v26.12.11 绿色版",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · 果核剥壳",
+   "sourceUrl": "https://www.ghxi.com/qownnotes.html",
    "riskNote": null
   },
   {
@@ -737,30 +749,6 @@
    "riskNote": "标题标注【存疑】，领取前需核实真实性及额度可用范围"
   },
   {
-   "title": "Oracle Cloud Always Free Ampere免费额度",
-   "benefit": "Oracle Always Free Ampere免费额度包含2 OCPU和12GB内存。",
-   "category": "VPS云服务",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "vuncloud.com",
-   "sourceUrl": "https://vuncloud.com/blog/articles/2026-12-11-global-free-cloud-resources-servers-credits-always-free/2026-12-11-global-free-cloud-resources-servers-credits-always-free.html",
-   "riskNote": "超出免费额度的资源可能产生费用，创建实例时需核对规格和区域可用性。"
-  },
-  {
-   "title": "GPT开源项目免费送6个月200美元Pro",
-   "benefit": "符合条件的GPT开源项目可免费申请6个月200美元Pro，已有用户申请成功",
-   "category": "AI与软件",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3403542",
-   "riskNote": "需提交申请，是否通过以审核为准"
-  },
-  {
    "title": "Qoder开源贡献者免费1个月Ultra",
    "benefit": "开源维护者和活跃贡献者申请通过后，非付费用户可免费使用1个月价值200美元的Ultra订阅",
    "category": "AI与软件",
@@ -783,6 +771,18 @@
    "sourceName": "cashwars.app",
    "sourceUrl": "https://cashwars.app/bank-bonuses",
    "riskNote": "原文未列具体门槛和费用，申请前须在银行官方页核对全部条件"
+  },
+  {
+   "title": "Oracle Cloud Always Free Ampere免费额度",
+   "benefit": "Oracle Always Free Ampere免费额度包含2 OCPU和12GB内存。",
+   "category": "VPS云服务",
+   "tier": "S",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "vuncloud.com",
+   "sourceUrl": "https://vuncloud.com/blog/articles/2026-12-11-global-free-cloud-resources-servers-credits-always-free/2026-12-11-global-free-cloud-resources-servers-credits-always-free.html",
+   "riskNote": "超出免费额度的资源可能产生费用，创建实例时需核对规格和区域可用性。"
   },
   {
    "title": "Oracle与Google Cloud长期免费云实例",
