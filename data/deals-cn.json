@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-29T10:19:28+08:00",
- "dataDate": "2026-12-29",
+ "updatedAt": "2026-12-30T10:18:54+08:00",
+ "dataDate": "2026-12-30",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 54,
+ "count": 53,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -15,18 +15,6 @@
    "sourceName": "teczpert.com",
    "sourceUrl": "https://teczpert.com/best-cloud-free-tiers-for-developers/",
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
-  },
-  {
-   "title": "Epic免费领取《Alien: Isolation》",
-   "benefit": "Epic限时免费领取游戏《Alien: Isolation》",
-   "category": "其他",
-   "tier": "A",
-   "deadline": "2026-12-30",
-   "permanent": false,
-   "verified": "source",
-   "sourceName": "PerkRadar · Epic",
-   "sourceUrl": "https://store.epicgames.com/zh-CN/p/alien-isolation",
-   "riskNote": null
   },
   {
    "title": "Gemini 台湾大专生免费领 Google AI Plus 一年",
@@ -173,6 +161,30 @@
    "riskNote": null
   },
   {
+   "title": "1Password家庭版6年28.8元、个人版4年8.8元低价开通",
+   "benefit": "家庭版6年售价28.8元，个人版4年售价8.8元，可激活自己的账户",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1165192-1",
+   "riskNote": "论坛非官方售卖渠道，低价长期会员的来源及后续有效期需自行核实"
+  },
+  {
+   "title": "Epic 免费领取 Alien: Isolation「异形：隔离」",
+   "benefit": "Epic 12.29 掉落，免费领取《异形：隔离》",
+   "category": "其他",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1164477-1",
+   "riskNote": null
+  },
+  {
    "title": "QOwnNotes 开源 Markdown 笔记本 v26.12.11 绿色版",
    "benefit": "免费使用开源 Markdown 笔记本 QOwnNotes v26.12.11 绿色版",
    "category": "AI与软件",
@@ -291,30 +303,6 @@
    "sourceName": "PerkRadar · NodeSeek",
    "sourceUrl": "https://www.nodeseek.com/post-1149489-1",
    "riskNote": "名额有限；来源为论坛转述，参与前需核实活动真实性、套餐费用及额度使用限制"
-  },
-  {
-   "title": "Epic免费领取《抓地牢》(Dungeon Clawler)",
-   "benefit": "Epic连送游戏15天的第七款神秘游戏，可免费领取《抓地牢》(Dungeon Clawler)",
-   "category": "其他",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · NodeSeek",
-   "sourceUrl": "https://www.nodeseek.com/post-1149327-1",
-   "riskNote": "原文未注明领取截止时间，需尽快领取"
-  },
-  {
-   "title": "Zooproxy 圣诞福利：纯净住宅代理免费放送",
-   "benefit": "圣诞限时免费放送纯净住宅代理",
-   "category": "VPS云服务",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · V2EX推广",
-   "sourceUrl": "https://www.v2ex.com/t/1266652",
-   "riskNote": "摘要未说明免费额度与期限"
   },
   {
    "title": "Epic限时免费游戏《速速上菜！》",
