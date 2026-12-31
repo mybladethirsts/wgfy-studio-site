@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30T10:18:54+08:00",
- "dataDate": "2026-12-30",
+ "updatedAt": "2026-12-31T10:19:10+08:00",
+ "dataDate": "2026-12-31",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 73,
+ "count": 71,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -329,42 +329,6 @@
    "riskNote": "个人返现并非银行官方承诺,兑现依赖发帖人信用,参与前需核实返现条件"
   },
   {
-   "title": "元启AI（YQI AI）注册送$8 API额度，进群再送$10",
-   "benefit": "注册就送$8 API额度，进群再送$10额度，可通过一个Base URL调用Claude、GPT、Gemini等52个模型",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · V2EX推广",
-   "sourceUrl": "https://www.v2ex.com/t/1267022",
-   "riskNote": "第三方API中转站，额度使用规则以平台为准"
-  },
-  {
-   "title": "HyperAPI中转站评论留ID送15美元体验额度",
-   "benefit": "评论留ID可领15美元体验额度",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · V2EX推广",
-   "sourceUrl": "https://www.v2ex.com/t/1266858",
-   "riskNote": "体验额度使用范围和有效期原文未说明"
-  },
-  {
-   "title": "Antinuous联合OpenAI送新用户Astra额度：Ultra送5000美元、Max送1000美元",
-   "benefit": "接下来注册Ultra套餐的前200人各送5000美元6.3 Astra额度，注册Max套餐的前200人各送1000美元额度",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · NodeSeek",
-   "sourceUrl": "https://www.nodeseek.com/post-1149489-1",
-   "riskNote": "名额有限；来源为论坛转述，参与前需核实活动真实性、套餐费用及额度使用限制"
-  },
-  {
    "title": "AlphaX期货奖金最高800 USDT",
    "benefit": "绑定手机号得200 USDT、存入至少50 USDT得100 USDT、完成首笔交易得500 USDT期货仓位奖金,合计最高800 USDT",
    "category": "Crypto空投",
@@ -675,6 +639,18 @@
    "sourceName": "linux.do",
    "sourceUrl": "https://linux.do/t/topic/3234406",
    "riskNote": null
+  },
+  {
+   "title": "Adaption Labs 免费 $1,250 开源模型 API 额度",
+   "benefit": "注册送1,000 Credits，另有待核实的AFF额外250 Credits，1 Credit=$1，未使用额度永不过期",
+   "category": "AI与软件",
+   "tier": "S",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1168641-1",
+   "riskNote": "额外250 Credits待核实，实际到账以平台面板为准"
   },
   {
    "title": "三款免费机可任选（免费VPS）",
