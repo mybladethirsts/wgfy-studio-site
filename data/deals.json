@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-31T10:19:10+08:00",
- "dataDate": "2026-12-31",
+ "updatedAt": "2027-01-01T10:20:00+08:00",
+ "dataDate": "2027-01-01",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 71,
+ "count": 63,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -17,138 +17,6 @@
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
   },
   {
-   "title": "Gemini 台湾大专生免费领 Google AI Plus 一年",
-   "benefit": "台湾大专生可免费使用 Google AI Plus 一年，需在12月31日前兑换",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "ai-tool-notes-ruy.pages.dev",
-   "sourceUrl": "https://ai-tool-notes-ruy.pages.dev/promos",
-   "riskNote": "仅限台湾大专生资格，逾期无法兑换；原文未说明绑卡及到期续费规则"
-  },
-  {
-   "title": "滴滴河源冬日出行150元券包",
-   "benefit": "免费领取最高150元打车券包，含6折券2张、7折券2张、8折券2张（每张最高抵20元）及75折券1张（最高抵30元）",
-   "category": "出行酒店",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.sohu.com",
-   "sourceUrl": "https://www.sohu.com/a/1115197544_121106875",
-   "riskNote": "优惠券领取后7天内有效且须在12月31日前使用，逾期失效"
-  },
-  {
-   "title": "东亚银行BEA开户最高HK$10,880奖励",
-   "benefit": "新开BEA GOAL或至尊理财账户最高HK$10,880;BEA GOAL新客HK$100现金加最高HK$400的2%数字交易返现",
-   "category": "海外银行",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "perk.hk",
-   "sourceUrl": "https://perk.hk/en/reviews/bea",
-   "riskNote": "最高奖励通常与账户类型、存款及交易条件相关,以银行条款为准;来源含推广链接"
-  },
-  {
-   "title": "汇丰香港Premier新客最高HK$25,000 RewardCash",
-   "benefit": "新Premier客户存入HK$1百万或以上新资金可得HK$7,000至HK$25,000 RewardCash",
-   "category": "海外银行",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.stashaway.hk",
-   "sourceUrl": "https://www.stashaway.hk/r/bank-account-opening-offers-hong-kong-2026",
-   "riskNote": "需存入大额新资金,奖励金额按档位在HK$7,000至HK$25,000之间"
-  },
-  {
-   "title": "WorkBuddy 国内版混元 4 Flash 限免",
-   "benefit": "混元 4 Flash 限时免费使用",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "bsky.app",
-   "sourceUrl": "https://bsky.app/profile/nixinhai.bsky.social/post/3n4hyp35l6s27",
-   "riskNote": null
-  },
-  {
-   "title": "双12家电数码国家补贴15%",
-   "benefit": "国补按实付15%补贴，家电封顶1500元、数码封顶500元，可与红包等叠加",
-   "category": "电商购物",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "xm.admin5.com",
-   "sourceUrl": "https://xm.admin5.com/news/16708641.shtml",
-   "riskNote": "需实际购买，补贴有品类封顶"
-  },
-  {
-   "title": "哈弗猛龙新能源限时优惠高达3.5万元",
-   "benefit": "哈弗猛龙新能源限时优惠高达3.5万元，含2万元置换补贴和2000元购车红包。",
-   "category": "其他",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "dealernew.autohome.com.cn",
-   "sourceUrl": "https://dealernew.autohome.com.cn/dealer/1593586644.html",
-   "riskNote": "需购车并支付2000元订金。"
-  },
-  {
-   "title": "Mox信用卡迎新：至高HK$3,000现金奖赏+2%无上限CashBack",
-   "benefit": "经MoneyHero用邀请码MOXPHONEMH申请Mox信用卡并完成指定签账、存款及分期，可享至高HK$3,000现金奖赏及2%无上限CashBack。",
-   "category": "银行支付",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.groupbuya.com",
-   "sourceUrl": "https://www.groupbuya.com/promocode/%E7%90%86%E8%B2%A1",
-   "riskNote": "至高奖赏需分别达成签账、存款及分期等条件，并非一次申请即得全额。"
-  },
-  {
-   "title": "StashAway开户赏高达HK$1,200",
-   "benefit": "输入邀请码MH26-HK开户并留存60日，开户赏高达HK$1,200或12,000 Max Miles。",
-   "category": "其他",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.groupbuya.com",
-   "sourceUrl": "https://www.groupbuya.com/promocode/理財?sort=_date&page=15",
-   "riskNote": "需留存60日，奖赏可选HK$1,200或12,000 Max Miles。"
-  },
-  {
-   "title": "富途牛牛开户：最高HK$4,088奖励",
-   "benefit": "全新客户用兑换码LI0099开户并入金留存，最高可获HK$4,088现金券或Apple Gift Card等奖励。",
-   "category": "其他",
-   "tier": "A",
-   "deadline": "2026-12-31",
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "www.mrmiles.hk",
-   "sourceUrl": "https://www.mrmiles.hk/futu/?utm_medium=paid&utm_source=fb&utm_id=120210274082210221&utm_content=120216858008600221&utm_term=120210274082320221&utm_campaign=120210274082210221",
-   "riskNote": "最高奖励需满足入金及留存要求，具体以官方规则为准。"
-  },
-  {
-   "title": "Three Routes 终身 Pro 0元领",
-   "benefit": "Three Routes 终身 Pro ¥0领取",
-   "category": "AI与软件",
-   "tier": "S",
-   "deadline": "2026-12-31",
-   "permanent": true,
-   "verified": "unverified",
-   "sourceName": "shop.coolhs.com",
-   "sourceUrl": "https://shop.coolhs.com/blog/software-lifetime-freebie-roundup-three-routes",
-   "riskNote": null
-  },
-  {
    "title": "币安十二月推荐邀请赛最高1,000 USDC代币券",
    "benefit": "邀请好友注册并完成关键任务累积推荐积分冲排行榜,最高赚1,000 USDC代币券,新受邀用户最高领15 USDC代币券",
    "category": "Crypto空投",
@@ -159,6 +27,18 @@
    "sourceName": "www.binance.bh",
    "sourceUrl": "https://www.binance.bh/zh-CN/support/announcement/detail/3a34aacba88641caa0be195b556347ee",
    "riskNote": "最高奖励需登上排行榜,非人人可得"
+  },
+  {
+   "title": "Epic 限时免费领取《PAYDAY 3》",
+   "benefit": "Epic 商店限时免费领取《PAYDAY 3》",
+   "category": "其他",
+   "tier": "A",
+   "deadline": "2027-01-08",
+   "permanent": false,
+   "verified": "source",
+   "sourceName": "PerkRadar · Epic",
+   "sourceUrl": "https://store.epicgames.com/zh-CN/p/payday-3",
+   "riskNote": null
   },
   {
    "title": "Claude Duet 付费计划免费促销额度",
@@ -206,6 +86,66 @@
    "verified": "unverified",
    "sourceName": "finance.sina.cn",
    "sourceUrl": "https://finance.sina.cn/2026-12-19/detail-inkerrww2136321.d.html",
+   "riskNote": null
+  },
+  {
+   "title": "阿里云通义千问免费送7000万Tokens",
+   "benefit": "通义千问免费送7000万Tokens",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "source",
+   "sourceName": "developer.aliyun.com",
+   "sourceUrl": "https://developer.aliyun.com/article/1809569",
+   "riskNote": "具体领取条件与有效期摘要未说明"
+  },
+  {
+   "title": "Gumlet Video长期免费档",
+   "benefit": "免费档含2GB存储、每月100GB流量、每月100 AI积分、1个席位及无广告4K/HDR10播放器",
+   "category": "VPS云服务",
+   "tier": "A",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "yangmaogo.cloud",
+   "sourceUrl": "https://yangmaogo.cloud/leads/offer-d6e60bb043e9908d",
+   "riskNote": "AI积分抵扣规则以控制台显示为准"
+  },
+  {
+   "title": "AOMEI 圣诞及2027新年21款工具免费赠送",
+   "benefit": "AOMEI联合Ashampoo、WiseCleaner、Glarysoft等厂商免费赠送21款备份、分区等工具",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "winningpc.com",
+   "sourceUrl": "https://winningpc.com/aomei-christmas-carnival-giveaway/comment-page-2/",
+   "riskNote": "原文未写明截止日期及免费授权期限"
+  },
+  {
+   "title": "BotVod 优选IP客户端免费开源",
+   "benefit": "MIT开源免费使用Cloudflare Anycast IPv4优选筛选、真实1MB回源测速与Spaceship DNS一键管理桌面工具",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1170793-1",
+   "riskNote": null
+  },
+  {
+   "title": "CueSky 免费开源动态天气自托管主页",
+   "benefit": "免费开源使用动态天气变化的浏览器起始页/自托管主页，含随城市天气、时间变化的动态壁纸",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "PerkRadar · NodeSeek",
+   "sourceUrl": "https://www.nodeseek.com/post-1170792-1",
    "riskNote": null
   },
   {
@@ -291,42 +231,6 @@
    "sourceName": "s.eus",
    "sourceUrl": "https://s.eus/en/post/3221509216477024955",
    "riskNote": null
-  },
-  {
-   "title": "OpenHands申请领100美元额度",
-   "benefit": "申请领取100美元额度，实测可用于6.3a、Opus 5.6",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3424182",
-   "riskNote": null
-  },
-  {
-   "title": "Netlify小渠道免费使用几乎所有OpenRouter模型",
-   "benefit": "通过Netlify小渠道可免费使用几乎所有OpenRouter模型",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3420743",
-   "riskNote": "小渠道稳定性与持续时间未说明，可能随时失效"
-  },
-  {
-   "title": "众安银行开户个人返现最高500港币",
-   "benefit": "开通众安银行账户可获发帖人个人返现,最高500港币",
-   "category": "海外银行",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · V2EX推广",
-   "sourceUrl": "https://www.v2ex.com/t/1267217",
-   "riskNote": "个人返现并非银行官方承诺,兑现依赖发帖人信用,参与前需核实返现条件"
   },
   {
    "title": "AlphaX期货奖金最高800 USDT",
@@ -689,18 +593,6 @@
    "riskNote": null
   },
   {
-   "title": "ChatGPT关联Devin免费领200美元额度",
-   "benefit": "免费领取200美元额度，实测可用于Opus 5.6、GPT6.3-Astra、Gemini 4 Neno",
-   "category": "AI与软件",
-   "tier": "S",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "PerkRadar · LINUX DO福利羊毛",
-   "sourceUrl": "https://linux.do/t/topic/3424269",
-   "riskNote": "标题标注【存疑】，领取前需核实真实性及额度可用范围"
-  },
-  {
    "title": "Qoder开源贡献者免费1个月Ultra",
    "benefit": "开源维护者和活跃贡献者申请通过后，非付费用户可免费使用1个月价值200美元的Ultra订阅",
    "category": "AI与软件",
@@ -855,6 +747,18 @@
    "sourceName": "getbonusboard.com",
    "sourceUrl": "https://getbonusboard.com/bank-bonus-requirements/",
    "riskNote": "需满足直接存款要求，奖金到账条件以银行条款为准"
+  },
+  {
+   "title": "Devin AI 绑定 ChatGPT 付费计划领 $200 Cloud Credit",
+   "benefit": "绑定 ChatGPT 付费计划可领取价值 $200 的 Devin Cloud Credit，有效期30天，约相当于体验一个月 Devin Max",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": "有效期30天",
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "yangmao.xxk.cc.cd",
+   "sourceUrl": "https://yangmao.xxk.cc.cd/",
+   "riskNote": "需已有或开通 ChatGPT 付费计划，额度有效期仅30天"
   }
  ]
 }
