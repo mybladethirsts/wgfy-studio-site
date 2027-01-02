@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T10:20:00+08:00",
- "dataDate": "2027-01-01",
+ "updatedAt": "2027-01-02T10:19:49+08:00",
+ "dataDate": "2027-01-02",
  "source": "公开情报聚合，分级 S/A；未核实条目标注 unverified，参与前请到来源页核实",
- "count": 63,
+ "count": 64,
  "items": [
   {
    "title": "Google Cloud新账户300美元额度",
@@ -17,16 +17,16 @@
    "riskNote": "额度90天后失效,超额使用可能产生收费,注意设置预算提醒"
   },
   {
-   "title": "币安十二月推荐邀请赛最高1,000 USDC代币券",
-   "benefit": "邀请好友注册并完成关键任务累积推荐积分冲排行榜,最高赚1,000 USDC代币券,新受邀用户最高领15 USDC代币券",
-   "category": "Crypto空投",
-   "tier": "A",
-   "deadline": "2027-01-01",
-   "permanent": false,
-   "verified": "source",
-   "sourceName": "www.binance.bh",
-   "sourceUrl": "https://www.binance.bh/zh-CN/support/announcement/detail/3a34aacba88641caa0be195b556347ee",
-   "riskNote": "最高奖励需登上排行榜,非人人可得"
+   "title": "FitAlarm 永久 Pro 限时免费",
+   "benefit": "可免费领取永久 Pro，明天零点恢复 ¥168",
+   "category": "AI与软件",
+   "tier": "S",
+   "deadline": "2027-01-03",
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "loria.are.ink",
+   "sourceUrl": "https://loria.are.ink/post/deals-16/",
+   "riskNote": null
   },
   {
    "title": "Epic 限时免费领取《PAYDAY 3》",
@@ -87,6 +87,18 @@
    "sourceName": "finance.sina.cn",
    "sourceUrl": "https://finance.sina.cn/2026-12-19/detail-inkerrww2136321.d.html",
    "riskNote": null
+  },
+  {
+   "title": "ZCode圣诞1亿GLM-5.4 Token第二轮开抢",
+   "benefit": "圣诞活动第二轮可抢1亿GLM-5.4 Token，先到先得",
+   "category": "AI与软件",
+   "tier": "A",
+   "deadline": null,
+   "permanent": false,
+   "verified": "unverified",
+   "sourceName": "loria.are.ink",
+   "sourceUrl": "https://loria.are.ink/post/deals-09/",
+   "riskNote": "限量先到先得，需准时抢领"
   },
   {
    "title": "阿里云通义千问免费送7000万Tokens",
@@ -195,18 +207,6 @@
    "sourceName": "PerkRadar · NodeSeek",
    "sourceUrl": "https://www.nodeseek.com/post-1159520-1",
    "riskNote": "新GitHub账号可能受限"
-  },
-  {
-   "title": "ZCode圣诞1亿GLM-5.4 Token第二轮开抢",
-   "benefit": "圣诞活动第二轮可抢1亿GLM-5.4 Token，先到先得",
-   "category": "AI与软件",
-   "tier": "A",
-   "deadline": null,
-   "permanent": false,
-   "verified": "unverified",
-   "sourceName": "loria.are.ink",
-   "sourceUrl": "https://loria.are.ink/post/deals-09/",
-   "riskNote": "限量先到先得，需准时抢领"
   },
   {
    "title": "PopVPN 圣诞免费领180天高级会员",
@@ -543,6 +543,18 @@
    "sourceName": "linux.do",
    "sourceUrl": "https://linux.do/t/topic/3234406",
    "riskNote": null
+  },
+  {
+   "title": "Folder Marker Home免费终身授权Giveaway",
+   "benefit": "免费领取Folder Marker Home终身授权，可通过右键菜单给Windows文件夹上色、加标签和图标",
+   "category": "AI与软件",
+   "tier": "S",
+   "deadline": null,
+   "permanent": true,
+   "verified": "unverified",
+   "sourceName": "winningpc.com",
+   "sourceUrl": "https://winningpc.com/folder-marker-coupon-code-giveaway-license-key/",
+   "riskNote": "原文摘要未注明截止时间，领取前需确认活动仍有效"
   },
   {
    "title": "Adaption Labs 免费 $1,250 开源模型 API 额度",
